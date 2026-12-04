@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/orchestra.jpg" alt="orchestra: a white-gloved hand conducting with a baton, which forms the slash between the angle brackets of a code tag" width="640">
+</p>
+
 # orchestra
 
 Run a piece of work as a Claude Code **agent team**: a feature you describe, a spec or SRS, one item of it, or the next step of your build plan.
