@@ -1,0 +1,17 @@
+{
+  "name": "orchestra-claude",
+  "version": "0.1.0",
+  "description": "Run a piece of work as a Claude Code agent team. Installs the /orchestra skill and its agents.",
+  "license": "MIT",
+  "bin": {
+    "orchestra": "bin/orchestra.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "agents"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
